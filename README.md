@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Hally Zambrano
+# 👋 Hi, I'm CodeSleeker
 
 I'm a Software Engineer and Embedded Systems Developer with experience building software applications, intelligent systems, IoT devices, and custom hardware solutions.
 
@@ -66,7 +66,5 @@ I value practical engineering, continuous learning, and building solutions that 
 ### 🔗 Connect With Me
 
 - GitHub: [@CodeSleeker](https://github.com/CodeSleeker)
-
-[![www.linkedin.com/in/hally-zambrano](https://img.shields.io/badge/Linkedin-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/hally-zambrano)
 
 
