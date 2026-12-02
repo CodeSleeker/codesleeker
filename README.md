@@ -63,8 +63,4 @@ I enjoy turning ideas into working products, whether that's developing an applic
 
 I value practical engineering, continuous learning, and building solutions that work beyond the development environment.
 
-### 🔗 Connect With Me
-
-- GitHub: [@CodeSleeker](https://github.com/CodeSleeker)
-
 
